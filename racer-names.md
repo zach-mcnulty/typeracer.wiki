@@ -1,39 +1,199 @@
-Jet Renderson
+Jett Calderon
 
-Blaze McKinnon
+Blaze Hartwell
 
-Raxx “Nitro” Dalton
+Raxx “Overclock” Mercer
 
-Cole Vyper
+Knox Virex
 
-Jettson Creed
+Tyron Flux Maddox
 
-Knox Railburn
+Zane Shockley
 
-Tyron “Slipstream” Maddox
+Cole Razor Vance
 
-Zane Helix
+Axel Hyperion
 
-Rory Shockwave Steele
+Pierce Neon Hale
 
-Kade Thunderlin
+Jax Railstorm
 
-Jax Torque Wilder
+Orion Vector Steele
 
-Lawson “Electro” Creed
+Kade Ionridge
 
-Pierce Overdrive Hale
+Striker Voltman
 
-Nova McCray
+Nova Blackridge
 
-Striker Dalton
+Trent Pulse Ward
 
-Gage Driftwell
+Rory “Afterburn” Kincaid
 
-Orion “Blitz” Hartley
+Gage Slipline
 
-Trent Cyclone Ward
+Jettson Overdrive
 
-Axel Renford
+Lawson Hex Creed
 
-Riven “Turbo” Carrick
+Riven Shockfall
+
+Blaze Cyberlin
+
+Knox Thunderholt
+
+Zane Driftcore
+
+Tyron “Redline” Cross
+
+Cole Warp Maddox
+
+Axel Neonforge
+
+Pierce Gridlock Hale
+
+Jax Flux Wilder
+
+Orion Helix Rowe
+
+Kade Turbo Ashcroft
+
+Striker Ion Dalton
+
+Nova Railwind
+
+Trent Voltstream
+
+Rory Shocklane
+
+Gage Hyperwell
+
+Jett Razorburn
+
+Lawson “Full Send” Mercer
+
+Riven Neon Carrick
+
+Blaze Overcrest
+
+Knox Vectorburn
+
+Zane Cyberhart
+
+Tyron Pulse Maddox
+
+Cole Drift Vyper
+
+Axel Shockwell
+
+Pierce Ionstorm
+
+Jax Thunderline
+
+Orion Gridfall
+
+Kade Hyperdrive
+
+Striker “Ghost Lap” Hale
+
+Nova Voltwood
+
+Trent Neon Ward
+
+Rory Turbo Steele
+
+Gage Railcore
+
+Jett Fluxley
+
+Lawson Shock Creed
+
+Riven Overburn
+
+Blaze Helixson
+
+Knox Aftershock
+
+Zane Ionridge
+
+Tyron Cyber Maddox
+
+Cole Thunder Vance
+
+Axel Driftforge
+
+Pierce Neonburn
+
+Jax Pulse Wilder
+
+Orion Shockwave Hart
+
+Kade Vectorlin
+
+Striker Railstorm
+
+Nova Hyperlane
+
+Trent Overdrive Ward
+
+Rory Flux Steele
+
+Gage Neonwell
+
+Jett Railburn Jr.
+
+Lawson “Voltage” Hale
+
+Riven Gridshock
+
+Blaze Ionfall
+
+Knox Turbohelm
+
+Zane Pulsecore
+
+Tyron Drift Maddox
+
+Cole Shockridge
+
+Axel Volt Renford
+
+Pierce Cyberline
+
+Jax Afterburn Wilder
+
+Orion Neon Crest
+
+Kade Shockwind
+
+Striker Flux Dalton
+
+Nova Ioncrest
+
+Trent Hyperstorm
+
+Rory “Firewall” Ward
+
+Gage Thunderwell
+
+Jett Vector Creed
+
+Lawson Gridlock
+
+Riven Shockforge
+
+Blaze Turbo Kincaid
+
+Knox Neonburn
+
+Zane Overclock
+
+Tyron Railshock
+
+Cole Hyper Vance
+
+Axel Pulsehart
+
+Pierce Voltstream
+
+Jax Cyberstorm
